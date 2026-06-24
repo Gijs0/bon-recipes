@@ -1,0 +1,11 @@
+# Uploadbestanden (afbeeldingen etc. — optioneel zelf toevoegen)
+uploads/hoofdstukken/*
+!uploads/hoofdstukken/.gitkeep
+
+# XAMPP / lokale bestanden
+*.log
+*.tmp
+
+# OS bestanden
+.DS_Store
+Thumbs.db
